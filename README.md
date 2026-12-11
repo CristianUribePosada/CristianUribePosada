@@ -21,33 +21,44 @@
 
 ## 🏆 Proyectos Destacados
 
-<h3>Draw This</h3>
-<a href="https://github.com/DrawThis/draw-this-project">
-  <img src="./img/draw.png" width="400px" alt="Draw This Project" />
-</a>
-<br>
-<a href="https://drawthis.vercel.app/">https://drawthis.vercel.app/</a>
-
-<h3>Proyecto UdeA</h3>
-<a href="https://github.com/CristianUribePosada/proyecto-UdeA">
-  <img src="./img/proyectoUdeA.png" width="400px" alt="Proyecto UdeA" />
-</a>
-<br>
-<a href="https://proyecto-udea.vercel.app/">https://proyecto-udea.vercel.app/</a>
-
-<h3>AthletaNet</h3>
-<a href="https://github.com/CristianUribePosada/AthletaNet">
-  <img src="./img/Athleta.png" width="400px" alt="AthletaNet" />
-</a>
-<br>
-<a href="https://athletanet.up.railway.app/">https://athletanet.up.railway.app/</a>
-
-<h3>MorseNap</h3>
-<a href="https://github.com/CristianUribePosada/MorseNap">
-  <img src="./img/MorseNap.png" width="400px" alt="MorseNap" />
-</a>
-<br>
-<a href="https://morsenap.up.railway.app">https://morsenap.up.railway.app/</a>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <h3>Draw This</h3>
+      <a href="https://github.com/DrawThis/draw-this-project">
+        <img src="./img/draw.png" width="100%" alt="Draw This Project" />
+      </a>
+      <br />
+      <a href="https://drawthis.vercel.app/">https://drawthis.vercel.app/</a>
+    </td>
+    <td width="50%" align="center">
+      <h3>Proyecto UdeA</h3>
+      <a href="https://github.com/CristianUribePosada/proyecto-UdeA">
+        <img src="./img/proyectoUdeA.png" width="100%" alt="Proyecto UdeA" />
+      </a>
+      <br />
+      <a href="https://proyecto-udea.vercel.app/">https://proyecto-udea.vercel.app/</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <h3>AthletaNet</h3>
+      <a href="https://github.com/CristianUribePosada/AthletaNet">
+        <img src="./img/Athleta.png" width="100%" alt="AthletaNet" />
+      </a>
+      <br />
+      <a href="https://athletanet.up.railway.app/">https://athletanet.up.railway.app/</a>
+    </td>
+    <td width="50%" align="center">
+      <h3>MorseNap</h3>
+      <a href="https://github.com/CristianUribePosada/MorseNap">
+        <img src="./img/MorseNap.png" width="100%" alt="MorseNap" />
+      </a>
+      <br />
+      <a href="https://morsenap.up.railway.app">https://morsenap.up.railway.app/</a>
+    </td>
+  </tr>
+</table>
 
 ## 🛠️ Mis Herramientas
 
