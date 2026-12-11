@@ -1,5 +1,5 @@
 <a href="https://github.com/CristianUribePosada/Portfolio">
-  <img src="./img/Banner Github.png" width="100%" alt="Banner Cristian Uribe - Desarrollador de Software" style="border-radius: 14px;" />
+  <img src="./img/Banner.png" width="100%" alt="Banner Cristian Uribe - Desarrollador de Software" style="border-radius: 14px;" />
 </a>
 
 ## 🚀 Sobre Mi
