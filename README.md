@@ -7,7 +7,7 @@
 <p>
   Estudiante de la carrera de Desarrollo de Software de la
   <a href="https://www.itm.edu.co/">
-    <img src="https://img.shields.io/badge/Instituci%C3%B3n_Universitaria_ITM-0072CE?style=for-the-badge&logo=education&logoColor=white" alt="ITM Medellin" />
+    <img src="https://img.shields.io/badge/Instituci%C3%B3n_Universitaria_ITM-0072CE?style=for-the-badge&logo=education&logoColor=white" alt="ITM" />
   </a>
   <br />
   Graduado como Técnico Laboral Auxiliar en Desarrollo de Software de la
