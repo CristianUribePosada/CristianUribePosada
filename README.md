@@ -1,4 +1,4 @@
-<a href="https://cristianuribe.vercel.app/">
+<a href="https://cristianuribe.dev/">
   <img src="./img/Banner.png" width="100%" alt="Banner Cristian Uribe - Desarrollador de Software" />
 </a>
 
