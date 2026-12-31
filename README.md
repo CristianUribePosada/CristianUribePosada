@@ -58,6 +58,16 @@
       <a href="https://morsenap.up.railway.app">https://morsenap.up.railway.app/</a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <h3>Nebo Agent</h3>
+      <a href="https://github.com/cristianuribeposada/nebo-agent">
+        <img src="./img/nebo.png" width="50%" alt="Nebo Agent" />
+      </a>
+      <br />
+      <a href="https://neboagent.vercel.app/">https://neboagent.vercel.app/</a>
+    </td>
+  </tr>
 </table>
 
 ## 🛠️ Mis Herramientas
